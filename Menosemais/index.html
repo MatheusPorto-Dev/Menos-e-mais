@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site oficial do grupo de pagode Menos é Mais - Músicas, shows, loja oficial e muito mais!">
+    <meta name="keywords" content="Menos é Mais, pagode, samba, música brasileira, grupo de pagode">
+    <title>Início | Menos é Mais</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Nunito:wght@400;600;700;800&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <span class="brand-logo">Menos é Mais</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="index.html"><i class="bi bi-house-fill"></i> Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="sobre.html"><i class="bi bi-people-fill"></i> Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="albuns.html"><i class="bi bi-music-note-beamed"></i> Álbuns</a></li>
+                <li class="nav-item"><a class="nav-link" href="tour.html"><i class="bi bi-geo-alt-fill"></i> Tour</a></li>
+                <li class="nav-item"><a class="nav-link" href="loja.php"><i class="bi bi-shop"></i> Loja</a></li>
+                <li class="nav-item"><a class="nav-link" href="contactos.html"><i class="bi bi-envelope-fill"></i> Contactos</a></li>
+            </ul>
+            <ul class="navbar-nav ms-auto align-items-center gap-2">
+                <li class="nav-item">
+                    <a class="nav-link cart-btn" href="cart.php"><i class="bi bi-cart-fill"></i></a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link btn-nav-login" href="login.php"><i class="bi bi-box-arrow-in-right"></i> Login</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link btn-nav-register" href="register.php"><i class="bi bi-person-plus-fill"></i> Registar</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+    <!-- HERO -->
+    <section class="hero-section">
+        <div class="hero-particles"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100 py-5">
+                <div class="col-lg-6 hero-content">
+                    <span class="hero-tag">🎵 Grupo de Pagode Brasileiro</span>
+                    <h1 class="hero-title">
+                        MENOS<br>É<br><span>MAIS</span>
+                    </h1>
+                    <p class="hero-subtitle">Simplicidade que move corações. Pagode de verdade, do Brasil para o mundo!</p>
+                    <div class="hero-btns d-flex flex-wrap gap-3">
+                        <a href="albuns.html" class="btn-primary-custom">
+                            <i class="bi bi-music-note-beamed me-2"></i>Ouvir Músicas
+                        </a>
+                        <a href="tour.html" class="btn-outline-custom">
+                            <i class="bi bi-calendar-event me-2"></i>Ver Shows
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 hero-img-wrap">
+                    <div style="border-radius: 24px; overflow: hidden; height: 420px;">
+                        <img src="imagens/fotodogrupo.jpg"
+                             alt="Grupo Menos é Mais"
+                             style="width: 100%; height: 100%; object-fit: contain; object-position: center top;">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="bi bi-chevron-double-down d-block fs-5 mb-1"></i>
+            Scroll
+        </div>
+    </section>
+
+    <!-- SOBRE (resumo) -->
+    <section class="section-pad bg-white">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-5 reveal">
+                    <div style="border-radius: 24px; overflow: hidden;">
+                        <img src="imagens/fotosobre.jpg"
+                             alt="Grupo Menos é Mais"
+                             style="width: 100%; height: auto; display: block;">
+                    </div>
+                </div>
+                <div class="col-lg-6 offset-lg-1 reveal">
+                    <span style="color: var(--laranja); font-weight: 800; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 3px;">Sobre o Grupo</span>
+                    <h2 class="section-title mt-2">Do coração<br>do <span>Brasil</span></h2>
+                    <div class="title-divider"></div>
+                    <p class="mb-3" style="color: #555; line-height: 1.8;">
+                        Fundado em São Paulo, o grupo <strong>Menos é Mais</strong> nasceu com a missão de levar o pagode autêntico para todos os cantos do Brasil. Com letras que falam de amor, saudade e alegria, o grupo conquistou milhões de fãs em pouco tempo.
+                    </p>
+                    <p class="mb-4" style="color: #555; line-height: 1.8;">
+                        Com mais de 10 anos de estrada, o grupo já lançou 5 álbuns, realizou centenas de shows e se tornou referência no pagode nacional.
+                    </p>
+                    <a href="sobre.html" class="btn-primary-custom">Conhecer o Grupo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ÚLTIMOS ÁLBUNS -->
+    <section class="section-pad" style="background: var(--cinza-claro);">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Últimos <span>Álbuns</span></h2>
+                <div class="title-divider mx-auto"></div>
+                <p class="section-subtitle mx-auto">Confira os trabalhos mais recentes do grupo</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="album-card">
+                        <div class="album-cover" style="padding: 0; overflow: hidden; height: 200px;">
+                            <img src="imagens/menosemaisaovivo.jpg" alt="Capa do álbum Menos é Mais ao Vivo"
+                                 style="width: 100%; height: 100%; object-fit: cover; object-position: center center;">
+                        </div>
+                        <div class="album-info">
+                            <div class="album-title">Menos é Mais ao Vivo</div>
+                            <div class="album-year">2023 &bull; 15 faixas</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="album-card">
+                        <div class="album-cover" style="padding: 0; overflow: hidden; height: 200px;">
+                            <img src="imagens/raizesdopagode.jpg" alt="Capa do álbum Raízes do Pagode"
+                                 style="width: 100%; height: 100%; object-fit: cover; object-position: center top;">
+                        </div>
+                        <div class="album-info">
+                            <div class="album-title">Raízes do Pagode</div>
+                            <div class="album-year">2021 &bull; 12 faixas</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 reveal">
+                    <div class="album-card">
+                        <div class="album-cover" style="padding: 0; overflow: hidden; height: 200px;">
+                            <img src="imagens/simplicidade.jpg" alt="Capa do álbum Simplicidade"
+                                 style="width: 100%; height: 100%; object-fit: cover; object-position: center center;">
+                        </div>
+                        <div class="album-info">
+                            <div class="album-title">Simplicidade</div>
+                            <div class="album-year">2019 &bull; 10 faixas</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5 reveal">
+                <a href="albuns.html" class="btn-primary-custom">Ver Todos os Álbuns</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRÓXIMOS SHOWS -->
+    <section class="section-pad bg-white">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h2 class="section-title">Próximos <span>Shows</span></h2>
+                <div class="title-divider mx-auto"></div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="tour-card reveal">
+                        <div class="tour-date-box">
+                            <div class="day">15</div>
+                            <div class="month">Jun</div>
+                        </div>
+                        <div class="tour-info flex-grow-1">
+                            <h5>São Paulo, SP</h5>
+                            <p><i class="bi bi-geo-alt"></i> Espaço das Américas</p>
+                        </div>
+                        <a href="tour.html" class="btn-primary-custom" style="font-size: 0.85rem; padding: 8px 20px; white-space: nowrap;">Ver Detalhes</a>
+                    </div>
+                    <div class="tour-card reveal">
+                        <div class="tour-date-box">
+                            <div class="day">28</div>
+                            <div class="month">Jun</div>
+                        </div>
+                        <div class="tour-info flex-grow-1">
+                            <h5>Rio de Janeiro, RJ</h5>
+                            <p><i class="bi bi-geo-alt"></i> Circo Voador</p>
+                        </div>
+                        <a href="tour.html" class="btn-primary-custom" style="font-size: 0.85rem; padding: 8px 20px; white-space: nowrap;">Ver Detalhes</a>
+                    </div>
+                    <div class="tour-card reveal">
+                        <div class="tour-date-box">
+                            <div class="day">12</div>
+                            <div class="month">Jul</div>
+                        </div>
+                        <div class="tour-info flex-grow-1">
+                            <h5>Belo Horizonte, MG</h5>
+                            <p><i class="bi bi-geo-alt"></i> Chevrolet Hall</p>
+                        </div>
+                        <a href="tour.html" class="btn-primary-custom" style="font-size: 0.85rem; padding: 8px 20px; white-space: nowrap;">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4 reveal">
+                <a href="tour.html" class="btn-outline-custom" style="color: var(--azul); border-color: var(--azul);">Ver Agenda Completa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA LOJA -->
+    <section class="section-pad" style="background: linear-gradient(135deg, #FFD700, #FF6B35);">
+        <div class="container text-center reveal">
+            <h2 style="font-family: 'Bebas Neue', sans-serif; font-size: clamp(2rem,5vw,4rem); letter-spacing: 3px; color: var(--azul); margin-bottom: 1rem;">
+                Loja Oficial
+            </h2>
+            <p style="color: rgba(26,26,46,0.75); font-size: 1.1rem; max-width: 500px; margin: 0 auto 2rem;">
+                Camisetas, bonés, CDs e muito mais! Vista a camisa do grupo!
+            </p>
+            <a href="loja.php" style="background: var(--azul); color: var(--amarelo); font-weight: 900; padding: 14px 40px; border-radius: 50px; text-decoration: none; font-size: 1.1rem; display: inline-block; transition: all 0.3s;">
+                <i class="bi bi-shop me-2"></i>Ir para a Loja
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="row gy-4">
+            <div class="col-lg-4 col-md-6">
+                <h5 class="footer-brand">Menos é Mais</h5>
+                <p class="footer-desc">O grupo de pagode que conquistou o Brasil com muito samba, amor e simplicidade. Menos é Mais mesmo!</p>
+                <div class="social-links mt-3">
+                    <a href="https://www.instagram.com/grupomenosemais/" title="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.youtube.com/@menosemaisoficial" title="YouTube"><i class="bi bi-youtube"></i></a>
+                    <a href="https://open.spotify.com/intl-pt/artist/6vTqEFbTtTRJsuIpzZgjxi" title="Spotify"><i class="bi bi-spotify"></i></a>
+                    <a href="https://www.tiktok.com/@grupomenosemais" title="TikTok"><i class="bi bi-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-3 col-6">
+                <h6 class="footer-heading">Navegação</h6>
+                <ul class="footer-links">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="albuns.html">Álbuns</a></li>
+                    <li><a href="tour.html">Tour</a></li>
+                    <li><a href="contactos.html">Contactos</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-2 col-md-3 col-6">
+                <h6 class="footer-heading">Minha Conta</h6>
+                <ul class="footer-links">
+                    <li><a href="loja.php">Loja</a></li>
+                    <li><a href="cart.php">Carrinho</a></li>
+                    <li><a href="profile.php">Perfil</a></li>
+                    <li><a href="login.php">Login</a></li>
+                    <li><a href="register.php">Registar</a></li>
+                </ul>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <h6 class="footer-heading">Contacto</h6>
+                <ul class="footer-contact">
+                    <li><i class="bi bi-envelope-fill"></i> contato@menosemais.com.br</li>
+                    <li><i class="bi bi-telephone-fill"></i> +55 (11) 99999-9999</li>
+                    <li><i class="bi bi-geo-alt-fill"></i> São Paulo, Brasil</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start">
+                <p class="footer-copy mb-0">&copy; 2025 Menos é Mais. Todos os direitos reservados.</p>
+            </div>
+            <div class="col-md-6 text-center text-md-end">
+                <p class="footer-copy mb-0">Feito com muito pagode!</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
